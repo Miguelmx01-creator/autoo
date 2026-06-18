@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.vs/
+descargas_temporales/
+logs/
+historial_descargas.json

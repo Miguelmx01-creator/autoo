@@ -1,0 +1,5 @@
+# Motor Jaguar - FASE 1
+# Dependencias del proyecto
+# Descargador de videos culturales usando yt-dlp
+
+yt-dlp>=2024.01.01
